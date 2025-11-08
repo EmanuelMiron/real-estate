@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .gold-50 { color: #FFFEF6; }
+  .gold-100 { color: #FEF9C3; }
+  .gold-200 { color: #FEF08A; }
+  .gold-300 { color: #FDE047; }
+  .gold-400 { color: #FACC15; }
+  .gold-500 { color: #EAB308; }
+  .gold-600 { color: #CA8A04; }
+  .gold-700 { color: #A16207; }
+  .gold-800 { color: #854D0E; }
+  .gold-900 { color: #713F12; }
+  
+  .bg-gold-50 { background-color: #FFFEF6; }
+  .bg-gold-100 { background-color: #FEF9C3; }
+  .bg-gold-200 { background-color: #FEF08A; }
+  .bg-gold-300 { background-color: #FDE047; }
+  .bg-gold-400 { background-color: #FACC15; }
+  .bg-gold-500 { background-color: #EAB308; }
+  .bg-gold-600 { background-color: #CA8A04; }
+  .bg-gold-700 { background-color: #A16207; }
+  .bg-gold-800 { background-color: #854D0E; }
+  .bg-gold-900 { background-color: #713F12; }
+  
+  .border-gold-50 { border-color: #FFFEF6; }
+  .border-gold-100 { border-color: #FEF9C3; }
+  .border-gold-200 { border-color: #FEF08A; }
+  .border-gold-300 { border-color: #FDE047; }
+  .border-gold-400 { border-color: #FACC15; }
+  .border-gold-500 { border-color: #EAB308; }
+  .border-gold-600 { border-color: #CA8A04; }
+  .border-gold-700 { border-color: #A16207; }
+  .border-gold-800 { border-color: #854D0E; }
+  .border-gold-900 { border-color: #713F12; }
+  
+  .text-gold-50 { color: #FFFEF6; }
+  .text-gold-100 { color: #FEF9C3; }
+  .text-gold-200 { color: #FEF08A; }
+  .text-gold-300 { color: #FDE047; }
+  .text-gold-400 { color: #FACC15; }
+  .text-gold-500 { color: #EAB308; }
+  .text-gold-600 { color: #CA8A04; }
+  .text-gold-700 { color: #A16207; }
+  .text-gold-800 { color: #854D0E; }
+  .text-gold-900 { color: #713F12; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Print styles for property comparison */
+@media print {
+  body {
+    background-color: white !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .print\:shadow-none {
+    box-shadow: none !important;
+  }
+  
+  .print\:border {
+    border: 1px solid #e5e7eb !important;
+  }
+  
+  .print\:bg-white {
+    background-color: white !important;
+  }
+  
+  table {
+    page-break-inside: auto;
+  }
+  
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+  
+  thead {
+    display: table-header-group;
+  }
+  
+  tfoot {
+    display: table-footer-group;
+  }
+}
