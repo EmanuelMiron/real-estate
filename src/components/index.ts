@@ -1,3 +1,5 @@
+export { default as Navigation } from './Navigation';
+export { default as FadeInSection } from './FadeInSection';
 export { default as AgentProfileCard } from './AgentProfileCards/AgentProfileCard';
 export { default as AgentProfileCards } from './AgentProfileCards/AgentProfileCards';
 export { default as HeroSection } from './HeroSection';

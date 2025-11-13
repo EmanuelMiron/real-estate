@@ -2,59 +2,97 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  /* Neo-Playful Editorial Typography */
+  body {
+    font-weight: 350;
+    letter-spacing: 0.005em;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+  }
+}
+
 @layer utilities {
-  .gold-50 { color: #FFFEF6; }
-  .gold-100 { color: #FEF9C3; }
-  .gold-200 { color: #FEF08A; }
-  .gold-300 { color: #FDE047; }
-  .gold-400 { color: #FACC15; }
-  .gold-500 { color: #EAB308; }
-  .gold-600 { color: #CA8A04; }
-  .gold-700 { color: #A16207; }
-  .gold-800 { color: #854D0E; }
-  .gold-900 { color: #713F12; }
-  
-  .bg-gold-50 { background-color: #FFFEF6; }
-  .bg-gold-100 { background-color: #FEF9C3; }
-  .bg-gold-200 { background-color: #FEF08A; }
-  .bg-gold-300 { background-color: #FDE047; }
-  .bg-gold-400 { background-color: #FACC15; }
-  .bg-gold-500 { background-color: #EAB308; }
-  .bg-gold-600 { background-color: #CA8A04; }
-  .bg-gold-700 { background-color: #A16207; }
-  .bg-gold-800 { background-color: #854D0E; }
-  .bg-gold-900 { background-color: #713F12; }
-  
-  .border-gold-50 { border-color: #FFFEF6; }
-  .border-gold-100 { border-color: #FEF9C3; }
-  .border-gold-200 { border-color: #FEF08A; }
-  .border-gold-300 { border-color: #FDE047; }
-  .border-gold-400 { border-color: #FACC15; }
-  .border-gold-500 { border-color: #EAB308; }
-  .border-gold-600 { border-color: #CA8A04; }
-  .border-gold-700 { border-color: #A16207; }
-  .border-gold-800 { border-color: #854D0E; }
-  .border-gold-900 { border-color: #713F12; }
-  
-  .text-gold-50 { color: #FFFEF6; }
-  .text-gold-100 { color: #FEF9C3; }
-  .text-gold-200 { color: #FEF08A; }
-  .text-gold-300 { color: #FDE047; }
-  .text-gold-400 { color: #FACC15; }
-  .text-gold-500 { color: #EAB308; }
-  .text-gold-600 { color: #CA8A04; }
-  .text-gold-700 { color: #A16207; }
-  .text-gold-800 { color: #854D0E; }
-  .text-gold-900 { color: #713F12; }
+  /* Editorial-specific utilities */
+  .editorial-heading {
+    font-weight: 300;
+    letter-spacing: 0.03em;
+    line-height: 0.95;
+  }
+
+  .editorial-heading-relaxed {
+    font-weight: 300;
+    letter-spacing: 0.025em;
+    line-height: 1.1;
+  }
+
+  .editorial-subheading {
+    font-weight: 350;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+
+  .editorial-body {
+    font-weight: 350;
+    letter-spacing: 0.01em;
+    line-height: 1.65;
+  }
+
+  .editorial-label {
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+  }
+
+  .editorial-card {
+    background: white;
+    border: 1px solid #F0F0F0;
+  }
+
+  /* Asymmetric offset utilities */
+  .offset-left {
+    margin-left: -2rem;
+  }
+
+  .offset-right {
+    margin-right: -2rem;
+  }
+
+  .editorial-shadow {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  }
+}
+
+/* Slow, elegant animations (editorial pacing) */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(-10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeSlideUp {
+  animation: fadeSlideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
 .animate-fadeIn {
-  animation: fadeIn 0.3s ease-out forwards;
+  animation: fadeIn 0.5s ease-out forwards;
 }
 
 /* Print styles for property comparison */
